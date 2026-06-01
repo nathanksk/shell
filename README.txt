@@ -1,0 +1,1 @@
+Pacote base dos exercícios de Shell Script.
